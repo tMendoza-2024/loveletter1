@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You ♡</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #141e33 0%, #000080 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            animation: gradientShift 10s ease infinite;
+            background-size: 200% 200%;
+        }
+
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .letter-container {
+            background: #FFF8E7;
+            max-width: 700px;
+            padding: 60px 50px;
+            border-radius: 15px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            animation: fadeIn 1.5s ease-in;
+            position: relative;
+            overflow: hidden;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .letter-container::before {
+            content: '♡';
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            font-size: 40px;
+            color: #141e33;
+            opacity: 0.3;
+            animation: heartbeat 2s ease-in-out infinite;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        h1 {
+            color: #141e33;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+            font-weight: normal;
+        }
+
+        .greeting {
+            font-size: 1.3em;
+            color: #333;
+            margin-bottom: 25px;
+            font-style: italic;
+        }
+
+        .message {
+            line-height: 1.8;
+            color: #444;
+            font-size: 1.1em;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .signature {
+            margin-top: 40px;
+            text-align: right;
+            font-size: 1.2em;
+            color: #141e33;
+            font-style: italic;
+        }
+
+        .hearts {
+            text-align: center;
+            font-size: 2em;
+            color: #141e33;
+            margin-top: 30px;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.6; }
+        }
+
+        @media (max-width: 768px) {
+            .letter-container {
+                padding: 40px 30px;
+            }
+            h1 {
+                font-size: 2em;
+            }
+            .message {
+                font-size: 1em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="letter-container">
+        <h1>To My Love</h1>
+        
+        <div class="greeting">
+            To migo,
+        </div>
+
+        <div class="message">
+            Hi migo isnt this like soo cool, I said I wasnt gonna give u anything this v day but I lowk lied srry. i js wanna say how happy i am to have uuuu in my life i rlly love u and i hope u feel that, thru my meals that i cook u, my efforts to make genuine connections w the people u love and every single moment that i spend w u.
+        </div>
+
+        <div class="message">
+            thank you for being such a nice guy to me like genuinely. i wanted to make it sort of like code so it's like rlly cool and u can js click a link if u js wanna read this message hshhgwcds but yeah i really love you so much and i cannot wait to spend the next few years of my life with u.
+        </div>
+
+        <div class="message">
+            u r such a light to this world, u r genuie and i js appreciate ur presence in my life so much. genuinely. thank you. i love u so much and i hope u enjoy the fricking jacket. bye bye love u
+        </div>
+
+        <div class="signature">
+            the coolest person everrrrrr,<br>
+            jay ♡
+        </div>
+
+        <div class="hearts">
+            ♡ ♡ ♡
+        </div>
+    </div>
+</body>
+</html>
